@@ -2,105 +2,87 @@
 
 ## Найденные проблемы
 
-- `НормализоватьURL()` оставлял query string и fragment в адресе снимка
-  (в т.ч. `?token=`, `?apikey=`, `#section`, а также `host?query` без `/`).
-- Формулировки docs местами слишком широко обещали «секреты = presence-only»
-  без явного предупреждения про инфраструктуру / PII.
-- Release notes `v1.0.0` содержали широкую формулировку presence-only.
+- `НормализоватьURL()` оставлял query/fragment; credentials без схемы `user:pass@host` не снимались.
+- JSON результата сравнения сохранял полные локальные пути исходных `.basediff` в блоке `Источник`.
+- Формулировки privacy / presence-only требовали уточнения.
 
 ## Исправленные проблемы
 
-- Полное удаление query / fragment / `user:password@` при нормализации URL.
-- Булевы признаки `СодержалПараметрыЗапроса` / `СодержалФрагмент` /
-  `СодержитУчетныеДанные` без значений.
-- README / USERGUIDE / SECURITY / Issue Template / Release Notes согласованы.
-- Версия обработки `1.0.1` (tag `v1.0.1`, без перезаписи `v1.0.0`).
+- URL: удаление query, fragment, credentials со схемой и без схемы.
+- JSON export: только имена файлов (`Файл1` / `Файл2`), без каталогов.
+- README / USERGUIDE / SECURITY согласованы; остаточный риск URL path задокументирован.
+- Версия обработки `1.0.1`.
 
 ## Изменённые файлы
 
-- `Ext/ObjectModule.bsl` — URL sanitization + флаги
-- `README.md`, `USERGUIDE.md`, `SECURITY.md`
-- `.github/ISSUE_TEMPLATE/bug_report.md`
-- `HARDENING_REPORT.md`
-- `build/release/v1.0.1/*` (EPF, SHA-256, sources, notes)
+- `Ext/ObjectModule.bsl` — URL sanitization, `ИмяФайлаБезКаталога`
+- `Forms/Форма/Ext/Form/Module.bsl` — экспорт/чтение `Источник` без полных путей
+- `README.md`, `USERGUIDE.md`, `SECURITY.md`, `HARDENING_REPORT.md`
 
 ## URL sanitization
 
-Правило: в `Адрес` попадают только схема + хост + путь.
-
-Ручная проверка (зеркало алгоритма, 21 кейс, fails=0):
+Проверено вручную (зеркало алгоритма):
 
 | Вход | Результат |
 |---|---|
-| `…/path?token=ABC` | `…/path` |
-| `…?apikey=SECRET` | `…` (хост без query) |
-| `https://user:password@host/path` | `https://host/path` |
-| `…/path#section` | `…/path` |
-| `…/path?id=123&mode=test` | `…/path` |
-| `user:pass@…/v1/data?token=…#section` | `…/v1/data` |
-| `?token=`, `?access_token=`, `?apikey=`, `?api_key=`, `?secret=`, `?sig=`, `?signature=`, `?code=`, `?auth=`, `?session=`, `?ticket=` | значения не попадают в адрес |
+| `https://user:pass@example.com/path` | `https://example.com/path` |
+| `user:pass@example.com/path` | `example.com/path` |
+| `https://example.com/path?token=SECRET` | `https://example.com/path` |
+| `https://example.com?apikey=SECRET` | `https://example.com` |
+| `https://example.com/path#fragment` | `https://example.com/path` |
+| `https://example.com/path?a=1&token=SECRET` | `https://example.com/path` |
+
+Значения `pass` / `SECRET` / `fragment` в адрес не попадают.
+E-mail вида `user@host` без `:` в userinfo не режется как credentials.
+
+## Export privacy
+
+Полные локальные пути исходных `.basediff` файлов
+не включаются в JSON результата сравнения.
+
+Сохраняются только имена файлов (`Файл1`, `Файл2`).
+
+UI-подпись источника также показывает имена без каталогов.
 
 ## Secret handling
 
 Пароли / токены / ключи: только `заполнено` / `не заполнено` (без значения и без хеша).
-Legacy `заполнено|<hex>` нормализуется при чтении/сравнении.
 
 ## Snapshot privacy
 
-`.basediff` может содержать служебную, инфраструктурную и потенциально
-персональную информацию (имена пользователей ИБ, e-mail, hosts, БД,
-username СУБД без пароля, узлы обмена, IB id, метаданные конфигурации).
+`.basediff` может содержать служебную / инфраструктурную / потенциально персональную информацию.
 Production-снимки нельзя публиковать без проверки содержимого.
 
 ## Privileged mode
-
-Цепочка без изменений:
 
 ```text
 safe mode check → admin permission check → privileged mode → гарантированное выключение
 ```
 
-Привилегированный режим используется пользователем, имеющим административные
-полномочия, для чтения служебных настроек, необходимых для формирования снимка.
+Привилегированный режим используется пользователем с административными полномочиями
+для чтения служебных настроек, необходимых для формирования снимка.
 
 ## Documentation
 
-- README: сеансы агрегированно; явный список возможного содержимого снимка
-- USERGUIDE: disclaimer согласован с README (оговорка про запрет ограничения ответственности законом)
-- SECURITY.md: production `.basediff` / credentials / PII; открытый секрет = vulnerability
-- Issue Template: предупреждение про production snapshot и credentials
+- SECURITY.md: локальные пути; URL path residual risk; open secret = vulnerability
+- USERGUIDE: блок `Источник` — только имена файлов
 
 ## Release integrity
 
-- Tag: `v1.0.1` (не перезаписывать `v1.0.0`)
-- Версия в `СведенияОВнешнейОбработке`: `1.0.1`
-- Артефакты: `BaseDiff.epf` + `BaseDiff.epf.sha256` + sources + LICENSE
-
-SHA-256 релизного EPF:
-
-```
-2910e90d079af589cf420c1cbaa0cf479289dc6012cc0a6a9b2c89dbdefa36c4  build/BaseDiff.epf
-```
+- Version: 1.0.1
+- Git tag: v1.0.1
+- EPF rebuilt from current sources
+- SHA-256: `121d9812e48712909c1220b286bc9eac93fe7f92b8f83877e979c595743b93f0  BaseDiff.epf`
 
 ## Остаточные технические риски
 
-- Классификация «секретного» поля зависит от кода провайдеров; неклассифицированное
-  строковое поле может попасть в снимок как обычное значение.
-- Hostname без схемы нормализуется упрощённо.
-- Бинарный EPF нужно сверять с SHA-256 перед Infostart.
+- Секрет в **path** URL может сохраняться (см. SECURITY.md).
+- Классификация секретных полей зависит от провайдеров.
+- Бинарный EPF сверять с SHA-256 перед Infostart.
 
 ## Требует ручной проверки владельцем
 
-Владелец должен самостоятельно подтвердить, что:
-
-- имеет право публиковать весь исходный код;
-- проект не содержит исходники работодателя или заказчика;
-- проект не содержит закрытые фрагменты клиентской конфигурации;
-- отсутствуют чужие материалы с несовместимой лицензией;
-- он имеет право распространять проект под MIT License;
-- собранный EPF проверен отдельно от исходников;
-- SHA-256 релизного EPF совпадает с опубликованным файлом.
-
-## Рекомендуемый tag
-
-`v1.0.1`
+- право публиковать код под MIT;
+- отсутствие кода работодателя/заказчика и чужих закрытых фрагментов;
+- проверка релизного EPF и SHA-256;
+- просмотр содержимого sample `.basediff` / JSON перед публичной демонстрацией.
