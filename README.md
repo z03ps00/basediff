@@ -13,7 +13,7 @@
 [![UI](https://img.shields.io/badge/UI-managed%20forms-informational.svg)](#требования)
 [![GitHub](https://img.shields.io/badge/author-z03ps00-black.svg)](https://github.com/z03ps00)
 
-[Руководство](USERGUIDE.md) · [Лицензия](LICENSE) · [Infostart](https://infostart.ru/profile/2051609/)
+[Руководство](USERGUIDE.md) · [Лицензия](LICENSE) · [Infostart](https://infostart.ru/1c/articles/2759020/)
 
 </div>
 
