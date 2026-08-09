@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Информация об обработке</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>None</CommandBarLocation>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<Width>55</Width>
+	<Height>42</Height>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаОсновная" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основное</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОсновнаяРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<LabelDecoration name="НадписьНазвание" id="3">
+					<HorizontalStretch>true</HorizontalStretch>
+					<Font ref="style:NormalTextFont" bold="true" kind="StyleItem" height="12"/>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>BaseDiff 1.0</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьНазваниеКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="НадписьНазваниеРасширеннаяПодсказка" id="5"/>
+				</LabelDecoration>
+				<InputField name="Назначение" id="6">
+					<DataPath>Назначение</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Назначение</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>3</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<MultiLine>true</MultiLine>
+					<ContextMenu name="НазначениеКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="НазначениеРасширеннаяПодсказка" id="8"/>
+				</InputField>
+				<InputField name="Возможности" id="9">
+					<DataPath>Возможности</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Возможности</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>3</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<MultiLine>true</MultiLine>
+					<ContextMenu name="ВозможностиКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="ВозможностиРасширеннаяПодсказка" id="11"/>
+				</InputField>
+				<InputField name="Требования" id="12">
+					<DataPath>Требования</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Требования</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>2</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<MultiLine>true</MultiLine>
+					<ContextMenu name="ТребованияКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="ТребованияРасширеннаяПодсказка" id="14"/>
+				</InputField>
+				<LabelDecoration name="НадписьВерсияСнимка" id="15">
+					<HorizontalStretch>true</HorizontalStretch>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Версия формата снимка</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьВерсияСнимкаКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="НадписьВерсияСнимкаРасширеннаяПодсказка" id="17"/>
+				</LabelDecoration>
+				<LabelDecoration name="НадписьВерсияПрофиля" id="18">
+					<HorizontalStretch>true</HorizontalStretch>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Версия формата профиля</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьВерсияПрофиляКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="НадписьВерсияПрофиляРасширеннаяПодсказка" id="20"/>
+				</LabelDecoration>
+				<LabelDecoration name="НадписьПрофильИнфостартПодпись" id="40">
+					<HorizontalStretch>true</HorizontalStretch>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Профиль на Инфостарт:</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьПрофильИнфостартПодписьКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="НадписьПрофильИнфостартПодписьРасширеннаяПодсказка" id="42"/>
+				</LabelDecoration>
+				<LabelDecoration name="ПрофильИнфостарт" id="43">
+					<HorizontalStretch>true</HorizontalStretch>
+					<Hyperlink>true</Hyperlink>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>https://infostart.ru/profile/2051609/</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПрофильИнфостартКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ПрофильИнфостартРасширеннаяПодсказка" id="45"/>
+					<Events>
+						<Event name="Click">ПрофильИнфостартНажатие</Event>
+					</Events>
+				</LabelDecoration>
+				<LabelDecoration name="НадписьПрофильGitHubПодпись" id="50">
+					<HorizontalStretch>true</HorizontalStretch>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Профиль на GitHub:</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьПрофильGitHubПодписьКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="НадписьПрофильGitHubПодписьРасширеннаяПодсказка" id="52"/>
+				</LabelDecoration>
+				<LabelDecoration name="ПрофильGitHub" id="53">
+					<HorizontalStretch>true</HorizontalStretch>
+					<Hyperlink>true</Hyperlink>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>https://github.com/z03ps00</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПрофильGitHubКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="ПрофильGitHubРасширеннаяПодсказка" id="55"/>
+					<Events>
+						<Event name="Click">ПрофильGitHubНажатие</Event>
+					</Events>
+				</LabelDecoration>
+				<InputField name="ЛицензияИОграничения" id="46">
+					<DataPath>ЛицензияИОграничения</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Лицензия и ограничения</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>8</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<MultiLine>true</MultiLine>
+					<ContextMenu name="ЛицензияИОграниченияКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="ЛицензияИОграниченияРасширеннаяПодсказка" id="48"/>
+				</InputField>
+				<InputField name="ТекстЛицензииMIT" id="56">
+					<DataPath>ТекстЛицензииMIT</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текст лицензии MIT</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>10</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<MultiLine>true</MultiLine>
+					<ContextMenu name="ТекстЛицензииMITКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ТекстЛицензииMITРасширеннаяПодсказка" id="58"/>
+				</InputField>
+				<UsualGroup name="ГруппаКнопки" id="27">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кнопки</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаКнопкиРасширеннаяПодсказка" id="28"/>
+					<ChildItems>
+						<Button name="Закрыть" id="29">
+							<Type>UsualButton</Type>
+							<DefaultButton>true</DefaultButton>
+							<CommandName>Form.StandardCommand.Close</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Закрыть</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="ЗакрытьРасширеннаяПодсказка" id="30"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="31">
+			<Type>
+				<v8:Type>cfg:ExternalDataProcessorObject.BaseDiff</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Назначение" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Назначение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Возможности" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Возможности</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Требования" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Требования</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЛицензияИОграничения" id="49">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Лицензия и ограничения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекстЛицензииMIT" id="59">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текст лицензии MIT</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>

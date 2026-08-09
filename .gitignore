@@ -1,0 +1,20 @@
+# Временные дампы форм / отладка
+_form_*.json
+*.epf
+*.tmp
+*.log
+
+# BaseDiff snapshots
+*.basediff
+*.basediffprofile
+
+# ОС / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Служебное
+*.bak

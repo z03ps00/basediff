@@ -1,0 +1,1737 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>BaseDiff 1.0</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>None</CommandBarLocation>
+	<SaveDataInSettings>DontUse</SaveDataInSettings>
+	<AutoSaveDataInSettings>DontUse</AutoSaveDataInSettings>
+	<Width>110</Width>
+	<Height>42</Height>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаОсновная" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основное</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОсновнаяРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСведенияОБазе" id="60">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущая база</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>NormalSeparation</Representation>
+					<ShowTitle>true</ShowTitle>
+					<ExtendedTooltip name="ГруппаСведенияОБазеРасширеннаяПодсказка" id="61"/>
+					<ChildItems>
+						<LabelDecoration name="НадписьСведенияОБазе" id="3">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сведения о текущей базе будут загружены при открытии</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="НадписьСведенияОБазеКонтекстноеМеню" id="4"/>
+							<ExtendedTooltip name="НадписьСведенияОБазеРасширеннаяПодсказка" id="5"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаШапкаДействий" id="600">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шапка</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаШапкаДействийРасширеннаяПодсказка" id="601"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаСтрокаСценарийИЛоготип" id="602">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сценарий и логотип</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<VerticalAlign>Center</VerticalAlign>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСтрокаСценарийИЛоготипРасширеннаяПодсказка" id="603"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаОсновныеДействия" id="62">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Основной сценарий</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сначала образец на продуктивной (рабочей) базе, затем сравнение на проверяемой (тестовой)</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>false</HorizontalStretch>
+									<Group>Horizontal</Group>
+									<Representation>NormalSeparation</Representation>
+									<ShowTitle>true</ShowTitle>
+									<ExtendedTooltip name="ГруппаОсновныеДействияРасширеннаяПодсказка" id="63"/>
+									<ChildItems>
+										<Button name="СоздатьЭталон" id="8">
+											<Type>UsualButton</Type>
+											<DefaultButton>true</DefaultButton>
+											<CommandName>Form.Command.СоздатьЭталон</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сохранить образец</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сохранить снимок текущей базы как образец (.basediff). Обычно на продуктивной (рабочей) базе.</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="СоздатьЭталонРасширеннаяПодсказка" id="9"/>
+										</Button>
+										<Button name="СравнитьСЭталоном" id="10">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.СравнитьСЭталоном</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сравнить с образцом</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сравнить файл образца с текущей базой. Обычно на тестовой.</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="СравнитьСЭталономРасширеннаяПодсказка" id="11"/>
+										</Button>
+										<Button name="ИнформацияОСнимке" id="22">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ИнформацияОСнимке</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Информация о снимке</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Показать паспорт и служебные метаданные файла .basediff.</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="ИнформацияОСнимкеРасширеннаяПодсказка" id="23"/>
+										</Button>
+										<CommandBar name="КоманднаяПанельЕщё" id="320">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ещё</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ExtendedTooltip name="КоманднаяПанельЕщёРасширеннаяПодсказка" id="321"/>
+											<ChildItems>
+												<Popup name="ПодменюЕщё" id="322">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ещё…</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedTooltip name="ПодменюЕщёРасширеннаяПодсказка" id="323"/>
+													<ChildItems>
+														<Button name="СоздатьСнимок" id="12">
+															<Type>CommandBarButton</Type>
+															<CommandName>Form.Command.СоздатьСнимок</CommandName>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Создать снимок (не образец)</v8:content>
+																</v8:item>
+															</Title>
+															<ExtendedTooltip name="СоздатьСнимокРасширеннаяПодсказка" id="13"/>
+														</Button>
+														<Button name="СравнитьДваСнимка" id="16">
+															<Type>CommandBarButton</Type>
+															<CommandName>Form.Command.СравнитьДваСнимка</CommandName>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Сравнить два снимка (файлы)</v8:content>
+																</v8:item>
+															</Title>
+															<ExtendedTooltip name="СравнитьДваСнимкаРасширеннаяПодсказка" id="17"/>
+														</Button>
+														<Button name="ОткрытьРезультатСравнения" id="330">
+															<Type>CommandBarButton</Type>
+															<CommandName>Form.Command.ОткрытьРезультатСравнения</CommandName>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Открыть результат сравнения…</v8:content>
+																</v8:item>
+															</Title>
+															<ExtendedTooltip name="ОткрытьРезультатСравненияРасширеннаяПодсказка" id="331"/>
+														</Button>
+														<Button name="ЭкспортРезультата" id="20">
+															<Type>CommandBarButton</Type>
+															<CommandName>Form.Command.ЭкспортРезультата</CommandName>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Сохранить результат сравнения…</v8:content>
+																</v8:item>
+															</Title>
+															<ExtendedTooltip name="ЭкспортРезультатаРасширеннаяПодсказка" id="21"/>
+														</Button>
+														<Button name="ИнформацияОбОбработке" id="575">
+															<Type>CommandBarButton</Type>
+															<CommandName>Form.Command.ИнформацияОбОбработке</CommandName>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Информация об обработке</v8:content>
+																</v8:item>
+															</Title>
+															<ExtendedTooltip name="ИнформацияОбОбработкеРасширеннаяПодсказка" id="576"/>
+														</Button>
+													</ChildItems>
+												</Popup>
+											</ChildItems>
+										</CommandBar>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаЛоготип" id="604">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Логотип</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<HorizontalStretch>true</HorizontalStretch>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЛоготипРасширеннаяПодсказка" id="605"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияЛоготип" id="606">
+											<Width>30</Width>
+											<Height>4</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<VerticalStretch>false</VerticalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>BaseDiff</v8:content>
+												</v8:item>
+											</Title>
+											<PictureSize>Proportionally</PictureSize>
+											<Picture>
+												<xr:Abs>Picture.png</xr:Abs>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ContextMenu name="ДекорацияЛоготипКонтекстноеМеню" id="607"/>
+											<ExtendedTooltip name="ДекорацияЛоготипРасширеннаяПодсказка" id="608"/>
+										</PictureDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<LabelDecoration name="НадписьПодсказкаСценария" id="324">
+							<TextColor>style:ПоясняющийТекст</TextColor>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сначала образец на продуктивной (рабочей) → потом сравнение на проверяемой (тестовой). Остальное — в «Ещё…».</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="НадписьПодсказкаСценарияКонтекстноеМеню" id="325"/>
+							<ExtendedTooltip name="НадписьПодсказкаСценарияРасширеннаяПодсказка" id="326"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПрофиль" id="66">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Правила (необязательно)</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Без профиля все отличия считаются неожиданными. Профиль помечает ожидаемые отличия окружений.</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>true</ShowTitle>
+					<ExtendedTooltip name="ГруппаПрофильРасширеннаяПодсказка" id="67"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПрофильСтрока" id="68">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Файл профиля</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПрофильСтрокаРасширеннаяПодсказка" id="69"/>
+							<ChildItems>
+								<InputField name="ПутьКПрофилю" id="24">
+									<DataPath>ПутьКПрофилю</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Профиль</v8:content>
+										</v8:item>
+									</Title>
+									<ChoiceButton>true</ChoiceButton>
+									<ClearButton>true</ClearButton>
+									<HorizontalStretch>true</HorizontalStretch>
+									<ContextMenu name="ПутьКПрофилюКонтекстноеМеню" id="25"/>
+									<ExtendedTooltip name="ПутьКПрофилюРасширеннаяПодсказка" id="26">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Файл .basediffprofile. Без него сравнение работает, но отличия не помечаются как ожидаемые.</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+									<Events>
+										<Event name="StartChoice">ПутьКПрофилюНачалоВыбора</Event>
+									</Events>
+								</InputField>
+								<Button name="НастроитьПрофиль" id="52">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.НастроитьПрофиль</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настроить…</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="НастроитьПрофильРасширеннаяПодсказка" id="53"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<LabelDecoration name="НадписьСтатус" id="27">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content></v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьСтатусКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="НадписьСтатусРасширеннаяПодсказка" id="29"/>
+				</LabelDecoration>
+				<UsualGroup name="ГруппаРезультатСравнения" id="100">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Результат сравнения</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>NormalSeparation</Representation>
+					<ShowTitle>true</ShowTitle>
+					<Enabled>false</Enabled>
+					<ExtendedTooltip name="ГруппаРезультатСравненияРасширеннаяПодсказка" id="101"/>
+					<ChildItems>
+						<LabelDecoration name="НадписьИсточникРезультата" id="420">
+							<Visible>false</Visible>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content></v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Откуда получен текущий результат сравнения и какие файлы участвовали.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Font ref="style:NormalTextFont" kind="StyleItem" scale="90"/>
+							<ContextMenu name="НадписьИсточникРезультатаКонтекстноеМеню" id="421"/>
+							<ExtendedTooltip name="НадписьИсточникРезультатаРасширеннаяПодсказка" id="422"/>
+						</LabelDecoration>
+						<LabelDecoration name="НадписьРезультатПусто" id="102">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Таблица станет доступна после сравнения с образцом или двух снимков.</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="НадписьРезультатПустоКонтекстноеМеню" id="103"/>
+							<ExtendedTooltip name="НадписьРезультатПустоРасширеннаяПодсказка" id="104"/>
+						</LabelDecoration>
+						<UsualGroup name="ГруппаСчётчики" id="105">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сводка</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСчётчикиРасширеннаяПодсказка" id="106"/>
+							<ChildItems>
+								<InputField name="ПроцентСоответствия" id="122">
+									<DataPath>ПроцентСоответствия</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Соответствие %</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Доля успешно сравнённых совпадений и ожидаемых. Нули в сводке скрыты; полное число «Совпало» — в подсказке после сравнения.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ReadOnly>true</ReadOnly>
+									<Width>10</Width>
+									<ContextMenu name="ПроцентСоответствияКонтекстноеМеню" id="123"/>
+									<ExtendedTooltip name="ПроцентСоответствияРасширеннаяПодсказка" id="124"/>
+								</InputField>
+								<InputField name="КоличествоКритическое" id="116">
+									<DataPath>КоличествоКритическое</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Критическое</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<Width>8</Width>
+									<ContextMenu name="КоличествоКритическоеКонтекстноеМеню" id="117"/>
+									<ExtendedTooltip name="КоличествоКритическоеРасширеннаяПодсказка" id="118"/>
+								</InputField>
+								<InputField name="КоличествоНеожиданное" id="119">
+									<DataPath>КоличествоНеожиданное</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отличие</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<Width>8</Width>
+									<ContextMenu name="КоличествоНеожиданноеКонтекстноеМеню" id="120"/>
+									<ExtendedTooltip name="КоличествоНеожиданноеРасширеннаяПодсказка" id="121"/>
+								</InputField>
+								<InputField name="КоличествоОжидаемое" id="113">
+									<DataPath>КоличествоОжидаемое</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>По правилу</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<Width>8</Width>
+									<ContextMenu name="КоличествоОжидаемоеКонтекстноеМеню" id="114"/>
+									<ExtendedTooltip name="КоличествоОжидаемоеРасширеннаяПодсказка" id="115"/>
+								</InputField>
+								<InputField name="КоличествоНеСравнено" id="107">
+									<DataPath>КоличествоНеСравнено</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Не удалось</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<Width>8</Width>
+									<ContextMenu name="КоличествоНеСравненоКонтекстноеМеню" id="108"/>
+									<ExtendedTooltip name="КоличествоНеСравненоРасширеннаяПодсказка" id="109"/>
+								</InputField>
+								<InputField name="КоличествоСовпало" id="110">
+									<DataPath>КоличествоСовпало</DataPath>
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Совпало</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<Width>8</Width>
+									<ContextMenu name="КоличествоСовпалоКонтекстноеМеню" id="111"/>
+									<ExtendedTooltip name="КоличествоСовпалоРасширеннаяПодсказка" id="112"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ТекстРазмерБаз" id="230">
+							<DataPath>ТекстРазмерБаз</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Размер данных</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Размер данных в таблицах ИБ. Не в таблице отличий и не в %. Без истории данных и расширений.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ReadOnly>true</ReadOnly>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ContextMenu name="ТекстРазмерБазКонтекстноеМеню" id="231"/>
+							<ExtendedTooltip name="ТекстРазмерБазРасширеннаяПодсказка" id="232"/>
+						</InputField>
+						<UsualGroup name="ГруппаТаблицаОтличий" id="500">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Все отличия</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<CollapsedRepresentationTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Все отличия</v8:content>
+								</v8:item>
+							</CollapsedRepresentationTitle>
+							<Collapsed>false</Collapsed>
+							<Representation>NormalSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаТаблицаОтличийРасширеннаяПодсказка" id="501"/>
+							<ChildItems>
+						<UsualGroup name="ГруппаФильтры" id="125">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Фильтры</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаФильтрыРасширеннаяПодсказка" id="126"/>
+							<ChildItems>
+								<InputField name="ФильтрСтатус" id="127">
+									<DataPath>ФильтрСтатус</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статус</v8:content>
+										</v8:item>
+									</Title>
+									<DropListButton>true</DropListButton>
+									<ChoiceButton>false</ChoiceButton>
+									<ClearButton>true</ClearButton>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChooseType>false</ChooseType>
+									<ContextMenu name="ФильтрСтатусКонтекстноеМеню" id="128"/>
+									<ExtendedTooltip name="ФильтрСтатусРасширеннаяПодсказка" id="129"/>
+									<Events>
+										<Event name="OnChange">ФильтрСтатусПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ФильтрКатегория" id="130">
+									<DataPath>ФильтрКатегория</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Категория</v8:content>
+										</v8:item>
+									</Title>
+									<DropListButton>true</DropListButton>
+									<ChoiceButton>false</ChoiceButton>
+									<ClearButton>true</ClearButton>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChooseType>false</ChooseType>
+									<ContextMenu name="ФильтрКатегорияКонтекстноеМеню" id="131"/>
+									<ExtendedTooltip name="ФильтрКатегорияРасширеннаяПодсказка" id="132"/>
+									<Events>
+										<Event name="OnChange">ФильтрКатегорияПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="Поиск" id="133">
+									<DataPath>Поиск</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Поиск</v8:content>
+										</v8:item>
+									</Title>
+									<ClearButton>true</ClearButton>
+									<HorizontalStretch>true</HorizontalStretch>
+									<ContextMenu name="ПоискКонтекстноеМеню" id="134"/>
+									<ExtendedTooltip name="ПоискРасширеннаяПодсказка" id="135"/>
+									<Events>
+										<Event name="OnChange">ПоискПриИзменении</Event>
+									</Events>
+								</InputField>
+								<Button name="ПоказатьТолькоНеожиданные" id="136">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПоказатьТолькоНеожиданные</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Только отличия</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ПоказатьТолькоНеожиданныеРасширеннаяПодсказка" id="137"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="Отличия" id="138">
+							<Representation>Tree</Representation>
+							<DataPath>Отличия</DataPath>
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<HeightInTableRows>10</HeightInTableRows>
+							<InitialTreeView>ExpandTopLevel</InitialTreeView>
+							<ContextMenu name="ОтличияКонтекстноеМеню" id="139"/>
+							<AutoCommandBar name="ОтличияКоманднаяПанель" id="140">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<SearchStringAddition name="ОтличияСтрокаПоиска" id="141"/>
+							<ViewStatusAddition name="ОтличияСостояниеПросмотра" id="142"/>
+							<SearchControlAddition name="ОтличияУправлениеПоиском" id="143"/>
+							<ChildItems>
+								<InputField name="ОтличияКатегория" id="144">
+									<DataPath>Отличия.Категория</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Категория</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ОтличияКатегорияКонтекстноеМеню" id="145"/>
+									<ExtendedTooltip name="ОтличияКатегорияРасширеннаяПодсказка" id="146"/>
+								</InputField>
+								<InputField name="ОтличияОбъект" id="150">
+									<DataPath>Отличия.Объект</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Объект</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ОтличияОбъектКонтекстноеМеню" id="151"/>
+									<ExtendedTooltip name="ОтличияОбъектРасширеннаяПодсказка" id="152"/>
+								</InputField>
+								<InputField name="ОтличияСтатус" id="147">
+									<DataPath>Отличия.Статус</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статус</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ОтличияСтатусКонтекстноеМеню" id="148"/>
+									<ExtendedTooltip name="ОтличияСтатусРасширеннаяПодсказка" id="149"/>
+								</InputField>
+								<InputField name="ОтличияПараметр" id="153">
+									<DataPath>Отличия.Параметр</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Параметр</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ОтличияПараметрКонтекстноеМеню" id="154"/>
+									<ExtendedTooltip name="ОтличияПараметрРасширеннаяПодсказка" id="155"/>
+								</InputField>
+								<InputField name="ОтличияЭталон" id="156">
+									<DataPath>Отличия.Эталон</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Образец</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ОтличияЭталонКонтекстноеМеню" id="157"/>
+									<ExtendedTooltip name="ОтличияЭталонРасширеннаяПодсказка" id="158"/>
+								</InputField>
+								<InputField name="ОтличияТекущее" id="159">
+									<DataPath>Отличия.Текущее</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Текущее</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ОтличияТекущееКонтекстноеМеню" id="160"/>
+									<ExtendedTooltip name="ОтличияТекущееРасширеннаяПодсказка" id="161"/>
+								</InputField>
+								<InputField name="ОтличияПояснение" id="162">
+									<DataPath>Отличия.Пояснение</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Пояснение</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ОтличияПояснениеКонтекстноеМеню" id="163"/>
+									<ExtendedTooltip name="ОтличияПояснениеРасширеннаяПодсказка" id="164"/>
+								</InputField>
+							</ChildItems>
+							<Events>
+								<Event name="Selection">ОтличияВыбор</Event>
+							</Events>
+						</Table>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаСравнениеРасширений" id="502">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Расширения: сравнение</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<CollapsedRepresentationTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Расширения: сравнение</v8:content>
+								</v8:item>
+							</CollapsedRepresentationTitle>
+							<Collapsed>true</Collapsed>
+							<Representation>NormalSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаСравнениеРасширенийРасширеннаяПодсказка" id="503"/>
+							<ChildItems>
+								<LabelDecoration name="НадписьИтогПрименимостиРасширений" id="504">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content></v8:content>
+										</v8:item>
+									</Title>
+									<Font ref="style:NormalTextFont" kind="StyleItem" scale="90"/>
+									<ContextMenu name="НадписьИтогПрименимостиРасширенийКонтекстноеМеню" id="505"/>
+									<ExtendedTooltip name="НадписьИтогПрименимостиРасширенийРасширеннаяПодсказка" id="506"/>
+								</LabelDecoration>
+								<LabelDecoration name="НадписьРасширенияНеСравнивались" id="507">
+									<Visible>false</Visible>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Расширения не сравнивались</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьРасширенияНеСравнивалисьКонтекстноеМеню" id="508"/>
+									<ExtendedTooltip name="НадписьРасширенияНеСравнивалисьРасширеннаяПодсказка" id="509"/>
+								</LabelDecoration>
+								<CheckBoxField name="ТолькоРасхожденияРасширений" id="510">
+									<DataPath>ТолькоРасхожденияРасширений</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Только расхождения</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ТолькоРасхожденияРасширенийКонтекстноеМеню" id="511"/>
+									<ExtendedTooltip name="ТолькоРасхожденияРасширенийРасширеннаяПодсказка" id="512"/>
+									<Events>
+										<Event name="OnChange">ТолькоРасхожденияРасширенийПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<Table name="СравнениеРасширений" id="513">
+									<Representation>List</Representation>
+									<DataPath>СравнениеРасширений</DataPath>
+									<ChangeRowSet>false</ChangeRowSet>
+									<ChangeRowOrder>false</ChangeRowOrder>
+									<HeightInTableRows>6</HeightInTableRows>
+									<ContextMenu name="СравнениеРасширенийКонтекстноеМеню" id="514"/>
+									<AutoCommandBar name="СравнениеРасширенийКоманднаяПанель" id="515">
+										<Autofill>false</Autofill>
+									</AutoCommandBar>
+									<SearchStringAddition name="СравнениеРасширенийСтрокаПоиска" id="516"/>
+									<ViewStatusAddition name="СравнениеРасширенийСостояниеПросмотра" id="517"/>
+									<SearchControlAddition name="СравнениеРасширенийУправлениеПоиском" id="518"/>
+									<Events>
+										<Event name="Selection">СравнениеРасширенийВыбор</Event>
+									</Events>
+									<ChildItems>
+										<InputField name="СравнениеРасширенийРасширение" id="519">
+											<DataPath>СравнениеРасширений.Расширение</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Расширение</v8:content>
+												</v8:item>
+											</Title>
+											<ReadOnly>true</ReadOnly>
+											<ContextMenu name="СравнениеРасширенийРасширениеКонтекстноеМеню" id="520"/>
+											<ExtendedTooltip name="СравнениеРасширенийРасширениеРасширеннаяПодсказка" id="521"/>
+										</InputField>
+										<InputField name="СравнениеРасширенийСтатус" id="522">
+											<DataPath>СравнениеРасширений.Статус</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Статус</v8:content>
+												</v8:item>
+											</Title>
+											<ReadOnly>true</ReadOnly>
+											<ContextMenu name="СравнениеРасширенийСтатусКонтекстноеМеню" id="523"/>
+											<ExtendedTooltip name="СравнениеРасширенийСтатусРасширеннаяПодсказка" id="524"/>
+										</InputField>
+										<CheckBoxField name="СравнениеРасширенийВОбразце" id="525">
+											<DataPath>СравнениеРасширений.ВОбразце</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>В образце</v8:content>
+												</v8:item>
+											</Title>
+											<ReadOnly>true</ReadOnly>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="СравнениеРасширенийВОбразцеКонтекстноеМеню" id="526"/>
+											<ExtendedTooltip name="СравнениеРасширенийВОбразцеРасширеннаяПодсказка" id="527"/>
+										</CheckBoxField>
+										<CheckBoxField name="СравнениеРасширенийВТекущей" id="528">
+											<DataPath>СравнениеРасширений.ВТекущей</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>В текущей</v8:content>
+												</v8:item>
+											</Title>
+											<ReadOnly>true</ReadOnly>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="СравнениеРасширенийВТекущейКонтекстноеМеню" id="529"/>
+											<ExtendedTooltip name="СравнениеРасширенийВТекущейРасширеннаяПодсказка" id="530"/>
+										</CheckBoxField>
+										<InputField name="СравнениеРасширенийВерсияА" id="531">
+											<DataPath>СравнениеРасширений.ВерсияА</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Версия (образец)</v8:content>
+												</v8:item>
+											</Title>
+											<ReadOnly>true</ReadOnly>
+											<ContextMenu name="СравнениеРасширенийВерсияАКонтекстноеМеню" id="532"/>
+											<ExtendedTooltip name="СравнениеРасширенийВерсияАРасширеннаяПодсказка" id="533"/>
+										</InputField>
+										<InputField name="СравнениеРасширенийВерсияБ" id="534">
+											<DataPath>СравнениеРасширений.ВерсияБ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Версия (текущая)</v8:content>
+												</v8:item>
+											</Title>
+											<ReadOnly>true</ReadOnly>
+											<ContextMenu name="СравнениеРасширенийВерсияБКонтекстноеМеню" id="535"/>
+											<ExtendedTooltip name="СравнениеРасширенийВерсияБРасширеннаяПодсказка" id="536"/>
+										</InputField>
+										<CheckBoxField name="СравнениеРасширенийАктивноА" id="537">
+											<DataPath>СравнениеРасширений.АктивноА</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Активно (образец)</v8:content>
+												</v8:item>
+											</Title>
+											<ReadOnly>true</ReadOnly>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="СравнениеРасширенийАктивноАКонтекстноеМеню" id="538"/>
+											<ExtendedTooltip name="СравнениеРасширенийАктивноАРасширеннаяПодсказка" id="539"/>
+										</CheckBoxField>
+										<CheckBoxField name="СравнениеРасширенийАктивноБ" id="540">
+											<DataPath>СравнениеРасширений.АктивноБ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Активно (текущая)</v8:content>
+												</v8:item>
+											</Title>
+											<ReadOnly>true</ReadOnly>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="СравнениеРасширенийАктивноБКонтекстноеМеню" id="541"/>
+											<ExtendedTooltip name="СравнениеРасширенийАктивноБРасширеннаяПодсказка" id="542"/>
+										</CheckBoxField>
+										<InputField name="СравнениеРасширенийПрименимостьА" id="543">
+											<DataPath>СравнениеРасширений.ПрименимостьА</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Применимость (образец)</v8:content>
+												</v8:item>
+											</Title>
+											<ReadOnly>true</ReadOnly>
+											<ContextMenu name="СравнениеРасширенийПрименимостьАКонтекстноеМеню" id="544"/>
+											<ExtendedTooltip name="СравнениеРасширенийПрименимостьАРасширеннаяПодсказка" id="545"/>
+										</InputField>
+										<InputField name="СравнениеРасширенийПрименимостьБ" id="546">
+											<DataPath>СравнениеРасширений.ПрименимостьБ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Применимость (текущая)</v8:content>
+												</v8:item>
+											</Title>
+											<ReadOnly>true</ReadOnly>
+											<ContextMenu name="СравнениеРасширенийПрименимостьБКонтекстноеМеню" id="547"/>
+											<ExtendedTooltip name="СравнениеРасширенийПрименимостьБРасширеннаяПодсказка" id="548"/>
+										</InputField>
+										<InputField name="СравнениеРасширенийОшибки" id="571">
+											<DataPath>СравнениеРасширений.Ошибки</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ошибки</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Нажмите, чтобы открыть полный текст замечаний применимости</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ReadOnly>true</ReadOnly>
+											<Width>10</Width>
+											<CellHyperlink>true</CellHyperlink>
+											<ContextMenu name="СравнениеРасширенийОшибкиКонтекстноеМеню" id="572"/>
+											<ExtendedTooltip name="СравнениеРасширенийОшибкиРасширеннаяПодсказка" id="573"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="41">
+			<Type>
+				<v8:Type>cfg:ExternalDataProcessorObject.BaseDiff</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ПутьКПрофилю" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Профиль сравнения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СведенияОБазе" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сведения о базе</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПутьКПоследнемуСнимку" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Последний снимок</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="РезультатСравненияJSON" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Результат сравнения (служебный)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИсточникРежим" id="423">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Режим источника результата</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>50</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИсточникПутьА" id="424">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь источника А</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИсточникПутьБ" id="425">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь источника Б</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КоличествоНеСравнено" id="200">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не удалось</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КоличествоСовпало" id="201">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Совпало</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КоличествоОжидаемое" id="202">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По правилу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КоличествоКритическое" id="203">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Критическое</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КоличествоНеожиданное" id="204">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отличие</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПроцентСоответствия" id="205">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Соответствие %</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекстРазмерБаз" id="233">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Размер данных</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрСтатус" id="206">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрКатегория" id="207">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Категория</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Поиск" id="208">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поиск</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Отличия" id="209">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отличия</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Категория" id="210">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Категория</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Статус" id="211">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЭтоГруппа" id="212">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Это группа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Объект" id="213">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Объект</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Параметр" id="214">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Параметр</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Эталон" id="215">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Образец</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Текущее" id="216">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущее</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Пояснение" id="217">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пояснение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="СравнениеРасширений" id="552">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сравнение расширений</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Расширение" id="553">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Расширение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Имя" id="554">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВОбразце" id="555">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>В образце</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ВТекущей" id="556">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>В текущей</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ВерсияА" id="557">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Версия (образец)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВерсияБ" id="558">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Версия (текущая)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="АктивноА" id="559">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Активно (образец)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="АктивноБ" id="560">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Активно (текущая)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПрименимостьА" id="561">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Применимость (образец)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПрименимостьБ" id="562">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Применимость (текущая)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Ошибки" id="574">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ошибки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗамечаниеА" id="563">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Замечание (образец)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗамечаниеБ" id="564">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Замечание (текущая)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Статус" id="565">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Пояснение" id="566">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пояснение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЕстьРасхождение" id="567">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть расхождение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЕстьПроблемаПрименимости" id="570">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть проблема применимости</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТолькоРасхожденияРасширений" id="568">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только расхождения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЕстьСравнениеРасширений" id="569">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть сравнение расширений</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекстИтогПрименимостиРасширений" id="570">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Итог применимости</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СоздатьЭталон" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить образец</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СоздатьЭталон</Action>
+		</Command>
+		<Command name="СравнитьСЭталоном" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сравнить с образцом</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СравнитьСЭталоном</Action>
+		</Command>
+		<Command name="СоздатьСнимок" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать снимок</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СоздатьСнимок</Action>
+		</Command>
+		<Command name="СравнитьДваСнимка" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сравнить два снимка</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СравнитьДваСнимка</Action>
+		</Command>
+		<Command name="УправлениеПравилами" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Управление правилами</v8:content>
+				</v8:item>
+			</Title>
+			<Action>УправлениеПравилами</Action>
+		</Command>
+		<Command name="НастроитьПрофиль" id="54">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настроить…</v8:content>
+				</v8:item>
+			</Title>
+			<Action>НастроитьПрофиль</Action>
+		</Command>
+		<Command name="ЭкспортРезультата" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить результат сравнения…</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЭкспортРезультата</Action>
+		</Command>
+		<Command name="ОткрытьРезультатСравнения" id="55">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть результат сравнения…</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ОткрытьРезультатСравнения</Action>
+		</Command>
+		<Command name="ИнформацияОСнимке" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Информация о снимке</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ИнформацияОСнимке</Action>
+		</Command>
+		<Command name="ИнформацияОбОбработке" id="577">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Информация об обработке</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ИнформацияОбОбработке</Action>
+		</Command>
+		<Command name="ПоказатьТолькоНеожиданные" id="300">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только отличия</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ПоказатьТолькоНеожиданные</Action>
+		</Command>
+	</Commands>
+</Form>
